@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kaal Browser Controls</title>
+    <link rel="stylesheet" href="sidepanel.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <p class="eyebrow">GESTURE + VOICE</p>
+        <h1>Kaal</h1>
+        <p class="intro">Browser controls stay inside this browser. Start a mode when you are ready.</p>
+      </header>
+
+      <section class="camera-card" aria-label="Hand tracking camera">
+        <video id="camera" autoplay muted playsinline></video>
+        <div id="camera-placeholder">Camera is off</div>
+        <p id="gesture-label">Gesture: waiting</p>
+      </section>
+
+      <div class="button-row">
+        <button id="gesture-button" class="primary">Start gestures</button>
+        <button id="voice-button">Start voice</button>
+      </div>
+
+      <button id="site-button" class="secondary">Enable this site</button>
+      <p id="site-status" class="status" role="status">Enable a site before controlling its page.</p>
+      <p id="status" class="status" role="status">Gestures start locked. Hold an open palm for one second to unlock.</p>
+
+      <section class="commands">
+        <h2>Voice commands</h2>
+        <p>“Kaal, new tab”, “next tab”, “previous tab”, “close tab”, “open YouTube”, or “search for …”.</p>
+      </section>
+
+      <section class="privacy">
+        <h2>Permissions and privacy</h2>
+        <p>Camera runs only while gestures are on. Voice recognition runs only while listening and may use your browser’s online speech service. Hand tracking runs locally in this extension.</p>
+      </section>
+
+      <ol id="activity" aria-live="polite"></ol>
+    </main>
+    <script type="module" src="sidepanel.js"></script>
+  </body>
+</html>

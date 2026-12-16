@@ -33,5 +33,10 @@ Languages: English, Hindi, Marathi (choose in the GUI).
 GUI dashboard, lock/unlock safety gesture, combined gesture+voice mode, adjustable sensitivity,
 voice feedback, command log, dictation, notes, reminders, multilingual voice.
 
+## Browser extension
+The `browser-extension` folder contains a Chrome/Edge extension version with browser-tab controls,
+on-page gestures, and voice commands. It requires separate installation and site permissions; it
+does not control desktop apps. See [browser-extension/README.md](browser-extension/README.md).
+
 ## Next steps
 Smart-home control (ESP32/Arduino relays), custom gestures, face-recognition login, offline voice (Vosk/Whisper).

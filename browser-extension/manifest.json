@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Kaal Gesture and Voice Assistant",
+  "version": "0.1.0",
+  "description": "Use hand gestures and voice commands to control browser tabs.",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "sidePanel"
+  ],
+  "optional_host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open Kaal controls"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}

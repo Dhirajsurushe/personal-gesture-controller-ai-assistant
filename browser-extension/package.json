@@ -1,0 +1,13 @@
+{
+  "name": "kaal-browser-extension",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/copy-mediapipe.mjs",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "1.4.0"
+  }
+}

@@ -1,0 +1,162 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", sans-serif;
+  background: #171923;
+  color: #eef0ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 290px;
+}
+
+main {
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #a6adc8;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+h1 {
+  margin: 3px 0;
+  font-size: 30px;
+}
+
+.intro,
+.status,
+.commands p,
+.privacy p {
+  color: #c5c9dd;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.intro {
+  margin: 0;
+}
+
+.camera-card {
+  position: relative;
+  min-height: 180px;
+  overflow: hidden;
+  border: 1px solid #41445a;
+  border-radius: 12px;
+  background: #090a10;
+}
+
+#camera {
+  display: block;
+  width: 100%;
+  min-height: 180px;
+  object-fit: cover;
+  transform: scaleX(-1);
+}
+
+#camera-placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #a6adc8;
+  font-size: 13px;
+}
+
+#camera-placeholder[hidden] {
+  display: none;
+}
+
+#gesture-label {
+  position: absolute;
+  right: 8px;
+  bottom: 4px;
+  left: 8px;
+  margin: 0;
+  padding: 5px 8px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.7);
+  font-size: 12px;
+}
+
+.button-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+button {
+  min-height: 40px;
+  border: 1px solid #4d526b;
+  border-radius: 8px;
+  background: #2b2e40;
+  color: inherit;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #383c52;
+}
+
+button:focus-visible {
+  outline: 2px solid #89b4fa;
+  outline-offset: 2px;
+}
+
+button.primary {
+  border-color: #89b4fa;
+  background: #89b4fa;
+  color: #11131d;
+}
+
+button.secondary {
+  width: 100%;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.status {
+  min-height: 18px;
+  margin: -8px 0 0;
+}
+
+.commands,
+.privacy {
+  padding: 12px;
+  border: 1px solid #34374b;
+  border-radius: 10px;
+  background: #202231;
+}
+
+h2 {
+  margin: 0 0 6px;
+  font-size: 14px;
+}
+
+.commands p,
+.privacy p {
+  margin: 0;
+}
+
+#activity {
+  max-height: 100px;
+  overflow: auto;
+  margin: 0;
+  padding-left: 20px;
+  color: #a6adc8;
+  font-size: 12px;
+}
