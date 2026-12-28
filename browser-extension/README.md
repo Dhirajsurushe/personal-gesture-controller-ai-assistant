@@ -11,6 +11,10 @@ This Chrome/Edge Manifest V3 extension brings a browser-only version of Kaal's g
 - Voice commands open an allowlisted website, search Google, create/close tabs, and switch tabs.
 - The last open tab is not closed.
 
+## Demo screenshots
+
+Add screenshots of the extension side panel and gesture/voice controls here. Upload the image files to a `screenshots/` directory, then embed them with Markdown, for example: `![Gesture controls](screenshots/gesture-controls.png)`.
+
 ## Permissions and privacy
 
 - The camera is requested only after pressing **Start gestures** and stops when gestures are stopped or the panel is closed.
