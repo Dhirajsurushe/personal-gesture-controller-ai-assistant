@@ -38,5 +38,33 @@ The `browser-extension` folder contains a Chrome/Edge extension version with bro
 on-page gestures, and voice commands. It requires separate installation and site permissions; it
 does not control desktop apps. See [browser-extension/README.md](browser-extension/README.md).
 
+
+## Project Demo & Screenshots
+
+Here are some screenshots demonstrating the actual working interface and features of the AI Gesture Control + Voice Assistant project.
+
+### 1. Hand Gesture Detection
+![Hand Gesture Detection](<img width="1918" height="992" alt="Screenshot 2026-12-28 203827" src="https://github.com/user-attachments/assets/bde8de6a-7954-4f6d-b3d5-a90787c54826" />
+
+
+### 2. Voice Assistant Interface
+![Voice Assistant] (<img width="2688" height="1512" alt="Gesture controller_Image" src="https://github.com/user-attachments/assets/4c7e7cbf-4386-44a6-8445-94a2b5802d52" />
+
+### 4. Gesture + Voice Combined Mode
+![Combined Mode](<img width="1888" height="846" alt="Screenshot 2026-12-28 203649" src="https://github.com/user-attachments/assets/6ad4d967-63a4-4bed-8b55-11e3547c9acf" />
+
+
+### 5. Command Execution & LOCKED GESTURE MODE
+![Command Log](<img width="1897" height="972" alt="Screenshot 2026-12-28 203915" src="https://github.com/user-attachments/assets/cce8fb16-9f0a-4865-94ea-3b85b66391ca" />
+
+
+### 6. Browser Extension
+![Browser Extension](<img width="2688" height="1512" alt="kaalGestureAND_AI_Image" src="https://github.com/user-attachments/assets/b329f7c0-f372-407e-bd5f-fb80ec873b4d" />
+
+
+
 ## Next steps
 Smart-home control (ESP32/Arduino relays), custom gestures, face-recognition login, offline voice (Vosk/Whisper).
+
+
+
